@@ -26,7 +26,6 @@ Create a folder appdata/tor-data/data (this will be used to preserve your relay
 Edit the docker parameters and run it.&#xD;
 &#xD;
 https://hub.docker.com/r/joshgaby/tor-server/</Overview>
-  <Icon>https://clipartart.com/images/tor-browser-icon-clipart-9.png</Icon>
   <ExtraParams>--init</ExtraParams>
   <Config Name="Server contact email" Target="CONTACT_EMAIL" Default="" Mode="" Description="" Type="Variable" Display="always" Required="false" Mask="false"></Config>
   <Config Name="Server nickname" Target="TOR_NICKNAME" Default="Tor4" Mode="" Description="" Type="Variable" Display="always" Required="true" Mask="false"></Config>
